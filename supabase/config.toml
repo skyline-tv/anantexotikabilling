@@ -1,0 +1,5 @@
+# Supabase local config (optional, for CLI usage)
+# Run: supabase init && supabase link --project-ref YOUR_REF
+
+[functions.create-staff]
+verify_jwt = true
